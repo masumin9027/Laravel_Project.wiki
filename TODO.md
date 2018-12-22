@@ -1,6 +1,10 @@
-プルリクを出す
 
 # 実装リスト
 ・laravelのプロジェクトを作成  
 ・ VueでUIを作成  
 ・.REST APIを実装  
+
+
+# REST API
+・GET /load param: url ->  対象のURLからテキストデータを取得して、レスポンスで返す
+・

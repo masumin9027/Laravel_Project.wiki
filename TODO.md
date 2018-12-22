@@ -6,5 +6,6 @@
 
 
 # REST API
-・GET /load param: url ->  対象のURLからテキストデータを取得して、レスポンスで返す
+・GET /load param: url ->  対象のURLからテキストデータを取得して、レスポンスで返す　　
+　HTML -> パース　-> text JSONでレスポンス返す  (qittaのサイトのテキストデータ)
 ・
